@@ -1,0 +1,25 @@
+site_name: Ticket Booking Service Documentation
+site_description: Documentation as Code for REST API Booking Service
+site_author: Lab 8
+docs_dir: docs
+
+theme:
+  name: material
+  font:
+    text: Roboto
+    code: Roboto Mono
+  palette:
+    primary: indigo
+    accent: deep purple
+
+nav:
+  - Home: README.md
+  - Architecture:
+    - SSD (Requirements): architecture/SSD.md
+    - SDD (System Design): architecture/SDD.md
+    - ISD (Infrastructure): architecture/ISD.md
+  - Quality Assurance:
+    - Test Strategy: quality/test-strategy.md
+    - Traceability Matrix: quality/traceability-matrix.md
+  - Developer:
+    - Onboarding: developer/onboarding.md
